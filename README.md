@@ -27,25 +27,24 @@ Currently shared as a project snapshot, with more to come.
 - Exploring ideas, asking questions, and creating things out of curiosity.
 
 ### 🛠️ My Toolbox
-### 🛠️ My Toolbox
 
 <p>
-  <img src="./assets/curiosity.png" width="32" height="32" align="middle" alt="" />
+  <img src="./curiosity.png" width="32" height="32" align="middle" alt="" />
   &nbsp; Human curiosity.
 </p>
 
 <p>
-  <img src="./assets/imagination.png" width="32" height="32" align="middle" alt="" />
+  <img src="./imagination.png" width="32" height="32" align="middle" alt="" />
   &nbsp; A wandering imagination.
 </p>
 
 <p>
-  <img src="./assets/ai.png" width="32" height="32" align="middle" alt="" />
+  <img src="./ai.png" width="32" height="32" align="middle" alt="" />
   &nbsp; The mighty (almost) superintelligence — AI.
 </p>
 
 <p>
-  <img src="./assets/learning.png" width="32" height="32" align="middle" alt="" />
+  <img src="./learning.png" width="32" height="32" align="middle" alt="" />
   &nbsp; A willingness to learn, experiment, and start over.
 </p>
 
