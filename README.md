@@ -27,16 +27,33 @@ Currently shared as a project snapshot, with more to come.
 - Exploring ideas, asking questions, and creating things out of curiosity.
 
 ### 🛠️ My Toolbox
+### 🛠️ My Toolbox
 
-- Human curiosity.
-- A wandering imagination.
-- The mighty (almost) superintelligence — AI.
-- A willingness to learn, experiment, and start over.
+<p>
+  <img src="./assets/curiosity.png" width="32" height="32" align="middle" alt="" />
+  &nbsp; Human curiosity.
+</p>
+
+<p>
+  <img src="./assets/imagination.png" width="32" height="32" align="middle" alt="" />
+  &nbsp; A wandering imagination.
+</p>
+
+<p>
+  <img src="./assets/ai.png" width="32" height="32" align="middle" alt="" />
+  &nbsp; The mighty (almost) superintelligence — AI.
+</p>
+
+<p>
+  <img src="./assets/learning.png" width="32" height="32" align="middle" alt="" />
+  &nbsp; A willingness to learn, experiment, and start over.
+</p>
+
 
 ### 🌿 Beyond Projects
 
 ♥️ You might find me wandering through forests, along coastlines, or in some quiet corner of the world, capturing little moments of beauty with my Canon or the Hasselblad my husband gave me.
 
-🧡 Or you might find me at the zoo, preparing tomorrow’s meals for the animals.
+♥️ Or you might find me at the zoo, preparing tomorrow’s meals for the animals.
 
-💙 Or perhaps I’m simply somewhere, lost in thought, wondering about life, the universe, and all sorts of wonderfully random things.
+♥️ Or perhaps I’m simply somewhere, lost in thought, wondering about life, the universe, and all sorts of wonderfully random things.
