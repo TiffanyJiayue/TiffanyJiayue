@@ -18,14 +18,6 @@ An independent project exploring statistical analysis, econometric modeling, for
 
 Currently shared as a project snapshot, with more to come.
 
-### 🐾 Things I Love
-
-- Animals, animals, and more animals.
-- Nature, wildlife, and the remarkable diversity of life on Earth.
-- Photography — collecting little moments of beauty.
-- Cooking, quiet mornings, and the joys of a simple life.
-- Exploring ideas, asking questions, and creating things out of curiosity.
-
 ### 🛠️ My Toolbox
 
 <p>
@@ -51,8 +43,8 @@ Currently shared as a project snapshot, with more to come.
 
 ### 🌿 Beyond Projects
 
-♥️ You might find me wandering through forests, along coastlines, or in some quiet corner of the world, capturing little moments of beauty with my Canon or the Hasselblad my husband gave me.
+📷 You might find me wandering through forests, along coastlines, or in some quiet corner of the world, capturing little moments of beauty with my Canon or the Hasselblad my husband gave me.
 
-♥️ Or you might find me at the zoo, preparing tomorrow’s meals for the animals.
+🧡 Or you might find me at the zoo, preparing tomorrow’s meals for the animals.
 
 ♥️ Or perhaps I’m simply somewhere, lost in thought, wondering about life, the universe, and all sorts of wonderfully random things.
