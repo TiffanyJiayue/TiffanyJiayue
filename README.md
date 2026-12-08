@@ -7,7 +7,7 @@ I enjoy the simple things in life, have a soft spot for animals, and occasionall
 - M.S. in Quantitative Economics — University of Pittsburgh
 - B.A. in Business Management Economics — University of California, Santa Cruz
 
-### 🌱 Personal Projects
+### 👩🏻‍🌾 Personal Projects
 
 <h4>
   <img src="./qip-logo.svg" width="32" height="32" align="middle" alt="QIP Logo" />
@@ -16,13 +16,13 @@ I enjoy the simple things in life, have a soft spot for animals, and occasionall
 
 An independent project exploring **statistical analysis, econometric modeling, forecasting, and transparent research workflows.**
 
-📸 **Project Snapshot**  
+**Project Snapshot**  
 A curated glimpse into the project, not yet a runnable release.
 
 🌱 **Still Growing**  
 Under active development, one idea at a time.
 
-🎬 **Demo Coming Soon!**  
+👷 **Demo Coming Soon!**  
 *A little more patience, a little more magic.*
 
 ### 🛠️ My Toolbox
