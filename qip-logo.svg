@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="192" height="192" role="img" aria-labelledby="title">
+  <title id="title">QIP — forest green</title>
+  <rect x="1" y="1" width="46" height="46" rx="12" fill="#193C38"/>
+  <path d="M10 36V11M10 36H39" stroke="#A8D5BA" stroke-width="1.5" fill="none"/>
+  <path d="M14 29L22 22L29 26L38 13" stroke="#E3EFE5" stroke-width="2" fill="none"/>
+  <g fill="#E3EFE5">
+    <circle cx="14" cy="29" r="2.7"/>
+    <circle cx="22" cy="22" r="2.7"/>
+    <circle cx="29" cy="26" r="2.7"/>
+    <circle cx="38" cy="13" r="2.7"/>
+  </g>
+</svg>
