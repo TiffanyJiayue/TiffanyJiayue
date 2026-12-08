@@ -10,13 +10,20 @@ I enjoy the simple things in life, have a soft spot for animals, and occasionall
 ### 🌱 Personal Projects
 
 <h4>
-  <img src="./qip-logo.svg" width="28" height="28" alt="QIP Logo" />
-  QIP
+  <img src="./qip-logo.svg" width="32" height="32" align="middle" alt="QIP Logo" />
+  &nbsp; QIP
 </h4>
 
-An independent project exploring statistical analysis, econometric modeling, forecasting, and transparent research workflows.
+An independent project exploring **statistical analysis, econometric modeling, forecasting, and transparent research workflows.**
 
-Currently shared as a project snapshot, with more to come.
+📸 **Project Snapshot**  
+A curated glimpse into the project, not yet a runnable release.
+
+🌱 **Still Growing**  
+Under active development, one idea at a time.
+
+🎬 **Demo Coming Soon!**  
+*A little more patience, a little more magic.*
 
 ### 🛠️ My Toolbox
 
