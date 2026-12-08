@@ -16,7 +16,7 @@ I enjoy the simple things in life, have a soft spot for animals, and occasionall
 
 An independent project exploring **statistical analysis, econometric modeling, forecasting, and transparent research workflows.**
 
-**Project Snapshot**  
+🧪 **Project Snapshot**  
 A curated glimpse into the project, not yet a runnable release.
 
 🌱 **Still Growing**  
