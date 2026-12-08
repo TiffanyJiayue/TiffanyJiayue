@@ -35,20 +35,8 @@ Currently shared as a project snapshot, with more to come.
 
 ### 🌿 Beyond Projects
 
-You might find me wandering through forests, along coastlines, or in some quiet corner of the world, capturing little moments of beauty with my Canon or the Hasselblad my husband gave me.
+♥️ You might find me wandering through forests, along coastlines, or in some quiet corner of the world, capturing little moments of beauty with my Canon or the Hasselblad my husband gave me.
 
-Or you might find me at the zoo, preparing tomorrow’s meals for the animals.
+🧡 Or you might find me at the zoo, preparing tomorrow’s meals for the animals.
 
-Or perhaps I’m simply somewhere, lost in thought, wondering about life, the universe, and all sorts of wonderfully random things.
-
-Still figuring out what it means to live a meaningful life, one ordinary day at a time.
-
-### 📫 Let's Connect
-
-Feel free to connect with me on LinkedIn or GitHub.
-
----
-
-*Just a little human, trying to make sense of a wonderfully complicated world.*
-
-
+💙 Or perhaps I’m simply somewhere, lost in thought, wondering about life, the universe, and all sorts of wonderfully random things.
