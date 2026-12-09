@@ -50,7 +50,7 @@ Under active development, one idea at a time.
 
 ### 🌿 Beyond Projects
 
-📷 You might find me wandering through forests, along coastlines, or in some quiet corner of the world, capturing little moments of beauty with my Canon or the Hasselblad my husband gave me.
+📷 You might find me wandering through forests, along coastlines, or in some quiet corner of the world, capturing little moments of beauty with my camera.
 
 🧡 Or you might find me at the zoo, preparing tomorrow’s meals for the animals.
 
